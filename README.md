@@ -8,28 +8,28 @@ I'm Elahe Moharrampour — a Computer Science student and Node.js Developer, pas
 class Elahe:
     def __init__(self):
         self.name = "Elahe Moharrampour"
-        self.pronouns = ["she", "her"]
-        self.major = "Computer Science Student"
-        self.role = "Node.js Developer"
-        self.languages = ["Python", "JavaScript"]
+        self.pronouns = ("she", "her")
+        self.education = "B.Sc. in Computer Science"
+        self.role = "Full-Stack Developer (Node.js & Python)"
+        self.languages = ["JavaScript", "TypeScript", "Python"]
 
-    def get-email(self):
-        return "Eli.mhrp1395@gmail.com"
-
-    def get-age(self):
-        b = date(2004, 4, 8)
-        t = date.today()
-        return t.year - b.year - ((t.month, t.day) < (b.month, b.day))
+    def get_contact(self):
+        return {
+            "email": "Eli.mhrp1395@gmail.com",
+            "linkedin": "https://linkedin.com/in/your-username",
+        }
 
     def skills(self):
         return {
-            "backEnd": {
-                "frameworks": ["Express.js", "Nest.js"],
-                "microServiceTools": ["gRPC", "RabbitMQ"],
-                "realTimeTools": ["socket.io"],
-                "databases": ["MongoDB", "PostgreSQL", "Redis"],
-                "architectures": ["MVC", "Clean Architecture", "SOLID"],
-                "apiTools": ["Postman", "Swagger"],
-            }
+            "backend": {
+                "frameworks": ["Node.js", "NestJS", "Express.js"],
+                "microservices": ["gRPC", "RabbitMQ"],
+                "realtime": ["Socket.IO"],
+                "databases": ["PostgreSQL", "MongoDB", "Redis"],
+                "architecture": ["Clean Architecture", "SOLID", "MVC"],
+                "api_tools": ["Swagger", "Postman"],
+            },
+            "frontend": ["React", "Next.js", "Tailwind CSS"],
         }
+
 ```
